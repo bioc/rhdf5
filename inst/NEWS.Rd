@@ -1,6 +1,15 @@
 \name{NEWS}
 \title{News for Package 'rhdf5'}
 
+\section{Changes in version 2.58.1}{
+  \subsection{Bug fixes}{
+    \itemize{
+      \item The \code{callGeneric} argument deprecation warning is now shown if 
+      \code{callGeneric} is explicitly provided when reading back dataframes.
+    }
+  }
+}
+
 \section{Changes in version 2.58.0}{
 
   \subsection{New features}{
